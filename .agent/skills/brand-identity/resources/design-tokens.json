@@ -1,0 +1,43 @@
+{
+  "colors": {
+    "background": "#000000",
+    "foreground": "#FFF9EE",
+    "primary": "#FFF9EE",
+    "accent": "#D4A747",
+    "accentDark": "#3F2A0A",
+    "secondary": "hsl(0 0% 10%)",
+    "muted": "hsl(0 0% 15%)",
+    "border": "hsl(0 0% 18%)",
+    "chapterLabel": "#D4A747",
+    "link": "#D4A747"
+  },
+  "typography": {
+    "fontFamilies": {
+      "heading": "'Panchang', Arial, sans-serif",
+      "body": "'Space Mono', 'Courier New', monospace",
+      "display": "'Panchang', Arial, sans-serif"
+    },
+    "fontSizes": {
+      "heroDisplay": "clamp(6rem, 18vw, 20rem)",
+      "h1": "clamp(3rem, 8vw, 8rem)",
+      "h2": "clamp(2rem, 5vw, 5rem)",
+      "h3": "clamp(1.5rem, 3vw, 2.5rem)",
+      "body": "1rem",
+      "bodyLarge": "1.5rem",
+      "small": "0.875rem",
+      "label": "0.75rem"
+    }
+  },
+  "borderRadius": {
+    "default": "0px",
+    "button": "9999px"
+  },
+  "spacing": {
+    "baseUnit": 4,
+    "containerPadding": "clamp(1.5rem, 5vw, 5rem)",
+    "sectionGap": "clamp(4rem, 10vh, 10rem)"
+  },
+  "effects": {
+    "grain": "subtle film grain overlay on dark backgrounds"
+  }
+}
